@@ -1,0 +1,5 @@
+/* Fondo negro para el navbar */
+.navbar {
+  background-color: #000 !important;
+  color: #fff;
+}
